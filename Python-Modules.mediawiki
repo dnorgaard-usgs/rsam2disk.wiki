@@ -1,6 +1,5 @@
 RsamSsam is written in Python and contains the following modules:
 
-
 	* RsamSsam- This is the point of entry.  Execute this code to start RsamSsam.
 	* config - Stores software execution configuration. By default it reads a JSON formatted configuration file called 'default-config.json'. Other JSON formatted configurations files can be loaded or created from within the application.  Below is an example of default-config.json:
 
@@ -146,5 +145,3 @@ File Outputs
 		* In example below, 00099 is the SSAM value for the frequency band 0 to 0.5.  00109 is the SSAM value for frequency band 0.5 to 1. And so forth.
 
 16-Feb-2017 00:13 00099 00109 00115 00113 00105 00091 00074 00060 00049 00045 00043 00042 00056 00069 00073 00088 0033
-
-	
