@@ -1,7 +1,4 @@
 
-Graphical User Interface
-
-
 	* Menus
 
 		* File - Options to save and load configuration
@@ -49,3 +46,4 @@ Graphical User Interface
 		* Recommend keeping time range short as possible.  Calculations for long time ranges will take a while.
 	* Plot Waveform - Plot one minute wave form of the channel mouse is hovered over.  Requires that one minute data (for RSAM or SSAM) be selected for it to work.
 	* Plot Spectrogram - Plot one minute spectrogram of the channel mouse is hovered over.  Requires that one minute data (for RSAM or SSAM) be selected for it to work.
+
