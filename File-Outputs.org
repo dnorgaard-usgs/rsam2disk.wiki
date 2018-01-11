@@ -1,0 +1,23 @@
+
+	* RSAM output filename in RSAM_<yyyymmdd>_<station>_<channel>_<network>_<location>_<duration in seconds>.csv
+
+		* Column 1 is date/time of RSAM calculation. It indicates the end of the period (1 min or 10 min) for which data was calculated.
+		* Column 2 is the RSAM value with DC offset accounted for (i.e. removed)
+		* Column 3 is the max amplitude value for duration
+		* Column 4 is the min amplitude value for duration
+		* Column 5 is the number of sample points used.  When the trend changes here it may indicate missing data.
+		* Column 6 is the estimated DC offset.  
+		* Example:
+
+15-Feb-2017 00:31:00, 6, 59, -4, 6001, 29
+
+	* SSAM output file name is SSAM_<yyyymmdd>_<station>_<channel>_<network>_<location>_<duration in seconds>.dat
+
+		* Data is space delimited
+		* First value is the date/time of SSAM calculation. It indicates the end of the period (1 min) for which data was calculated.
+		* The following values correspond to the SSAM values for each frequency band.  Currently the bands used are 
+[0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 8, 10, 15, 20 ]
+		* Upper threshold of band is not included.  For example, in the 1 to 1.5 band the 1.5 is not included.
+		* In example below, 00099 is the SSAM value for the frequency band 0 to 0.5.  00109 is the SSAM value for frequency band 0.5 to 1. And so forth.
+
+16-Feb-2017 00:13 00099 00109 00115 00113 00105 00091 00074 00060 00049 00045 00043 00042 00056 00069 00073 00088 0033
